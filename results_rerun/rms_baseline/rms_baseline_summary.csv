@@ -1,0 +1,4 @@
+split,recordings,rms_exceedances,persistent_alert_rows,exceedance_percent
+reference,200,22,4,11.0
+calibration,100,1,0,1.0
+evaluation,684,466,449,68.12865497076024

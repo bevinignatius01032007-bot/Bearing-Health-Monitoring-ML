@@ -1,0 +1,4 @@
+split,recordings,exceedances,persistent_alert_rows,exceedance_percent
+reference,200,5,0,2.5
+calibration,100,1,0,1.0
+evaluation,684,389,348,56.87134502923977

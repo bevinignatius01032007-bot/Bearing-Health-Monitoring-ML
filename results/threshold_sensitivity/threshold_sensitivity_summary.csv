@@ -1,0 +1,7 @@
+method,calibration_percentile,threshold,reference_exceedance_percent,reference_persistent_rows,calibration_exceedance_percent,evaluation_exceedance_percent,evaluation_persistent_rows,evaluation_alert_episodes,first_evaluation_alert_recording,first_evaluation_alert_timestamp,first_evaluation_alert_elapsed_hours
+RMS,95.0,0.07858871862365564,15.0,5,5.0,69.2982456140351,449,2,526,2004-02-16 02:02:39,87.5
+RMS,97.5,0.07866554086613228,12.0,4,3.0,68.85964912280701,449,2,526,2004-02-16 02:02:39,87.5
+RMS,99.0,0.07883363139903468,11.0,4,1.0,68.12865497076024,449,2,526,2004-02-16 02:02:39,87.5
+Isolation Forest,95.0,0.515504942632241,10.5,2,5.0,69.88304093567251,450,1,535,2004-02-16 03:32:39,89.0
+Isolation Forest,97.5,0.557885603078627,4.5,0,3.0,61.98830409356725,386,5,548,2004-02-16 05:42:39,91.16666666666667
+Isolation Forest,99.0,0.5859478134229129,2.5,0,1.0,56.87134502923976,348,7,589,2004-02-16 12:32:39,98.0

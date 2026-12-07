@@ -1,0 +1,3 @@
+method,evaluation_exceedances,persistent_alert_rows,persistent_alert_episodes,first_alert_recording,first_alert_timestamp,first_alert_elapsed_hours
+RMS,466,449,2,526,2004-02-16 02:02:39,87.5
+Isolation Forest,389,348,7,589,2004-02-16 12:32:39,98.0

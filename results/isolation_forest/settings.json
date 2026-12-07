@@ -1,0 +1,24 @@
+{
+  "features": [
+    "rms",
+    "peak_to_peak",
+    "crest_factor",
+    "kurtosis_pearson"
+  ],
+  "random_state": 42,
+  "n_estimators": 300,
+  "threshold_quantile": 0.99,
+  "score_threshold": 0.5859478134229129,
+  "score_direction": "Higher means more unusual",
+  "persistence_recordings": 3,
+  "first_rms_evaluation_alert": {
+    "recording": 526,
+    "timestamp": "2004-02-16 02:02:39",
+    "elapsed_hours": 87.5
+  },
+  "first_ml_evaluation_alert": {
+    "recording": 589,
+    "timestamp": "2004-02-16 12:32:39",
+    "elapsed_hours": 98.0
+  }
+}

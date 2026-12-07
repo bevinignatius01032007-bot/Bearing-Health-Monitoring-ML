@@ -1,0 +1,11 @@
+{
+  "feature": "rms",
+  "reference_recordings": 200,
+  "calibration_recordings": 100,
+  "evaluation_recordings": 684,
+  "threshold_quantile": 0.99,
+  "threshold": 0.07883363139903468,
+  "persistence_recordings": 3,
+  "first_evaluation_persistent_alert": "2004-02-16 02:02:39 (recording 526, elapsed 87.500 hours)",
+  "interpretation": "Exceedances are not confirmed fault labels. Early reference and calibration periods are assumed, not certified, healthy."
+}
